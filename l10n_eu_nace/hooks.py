@@ -2,7 +2,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 """Migration of NACE Rev. 2 industries to NACE Rev. 2.1, offline.
 
-It runs from the ``18.0.2.0.0`` migration script, and when installing the module
+It runs from the ``19.0.1.0.0`` migration script, and when installing the module
 for the NACE Rev. 2 sections that Odoo ships in ``base``.
 """
 
@@ -12,7 +12,7 @@ import re
 from collections import defaultdict
 
 from odoo import fields
-from odoo.osv import expression
+from odoo.fields import Domain
 from odoo.tools import file_open
 
 _logger = logging.getLogger(__name__)
@@ -224,7 +224,7 @@ def get_industry_fields(env):
                 field.type in ("many2one", "many2many")
                 and field.comodel_name == "res.partner.industry"
                 and field.store
-                and not field.compute
+                and (not field.compute or not field.readonly)
             ):
                 industry_fields[model_name].append(field)
     return industry_fields
@@ -242,8 +242,8 @@ def move_industry_records(env, old_to_new):
             .with_context(active_test=False, tracking_disable=True)
         )
         records = model.search(
-            expression.OR(
-                [[(field.name, "in", list(old_to_new))] for field in model_fields]
+            Domain.OR(
+                Domain(field.name, "in", list(old_to_new)) for field in model_fields
             )
         )
         many2one = [f.name for f in model_fields if f.type == "many2one"]
