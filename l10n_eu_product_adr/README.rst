@@ -133,6 +133,7 @@ Contributors
 - Isaac Gallart <igallart@puntsistemes.es>
 - Chau Le <chaulb@trobz.com>
 - Maksym Yankin <maksym.yankin@camptocamp.com>
+- Edilio Escalona <e.escalona@binhex.cloud>
 
 Other credits
 -------------
