@@ -130,13 +130,13 @@ promote its widespread use.
 .. |maintainer-yajo| image:: https://github.com/yajo.png?size=40px
     :target: https://github.com/yajo
     :alt: yajo
-.. |maintainer-edlopen| image:: https://github.com/edlopen.png?size=40px
-    :target: https://github.com/edlopen
-    :alt: edlopen
+.. |maintainer-EmilioPascual| image:: https://github.com/EmilioPascual.png?size=40px
+    :target: https://github.com/EmilioPascual
+    :alt: EmilioPascual
 
 Current `maintainers <https://odoo-community.org/page/maintainer-role>`__:
 
-|maintainer-rafaelbn| |maintainer-yajo| |maintainer-edlopen| 
+|maintainer-rafaelbn| |maintainer-yajo| |maintainer-EmilioPascual| 
 
 This module is part of the `OCA/community-data-files <https://github.com/OCA/community-data-files/tree/20.0/l10n_eu_nace>`_ project on GitHub.
 

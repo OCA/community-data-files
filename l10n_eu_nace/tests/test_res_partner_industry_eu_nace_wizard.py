@@ -3,7 +3,8 @@
 from unittest.mock import patch
 
 from odoo.tests import Form
-from odoo.tests.common import TransactionCase, new_test_user
+
+from odoo.addons.base.tests.common import BaseCommon
 
 from .test_en_nace_request_results import (
     NACE_COMMON,
@@ -18,15 +19,12 @@ MOCK_PATH = (
 )
 
 
-class TestResPartnerIndustryEUNaceWizard(TransactionCase):
+class TestResPartnerIndustryEUNaceWizard(BaseCommon):
+    _test_user_groups = ("base.group_system",)
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.uid = new_test_user(
-            cls.env,
-            login="test-manager",
-            groups="base.group_system",
-        )
         # The installation already created NACE Rev. 2.1: forget the mocked
         # codes, so the wizard creates them like new codes from the EU service
         industry = cls.env["res.partner.industry"]
@@ -44,9 +42,7 @@ class TestResPartnerIndustryEUNaceWizard(TransactionCase):
         lang_ids.write({"active": True})
 
     def wizard_eu_nace(self):
-        wizard = Form(
-            self.env["res.partner.industry.eu.nace.wizard"].with_user(self.uid)
-        )
+        wizard = Form(self.env["res.partner.industry.eu.nace.wizard"])
         import_wizard = wizard.save()
         return import_wizard
 
@@ -141,7 +137,7 @@ class TestResPartnerIndustryEUNaceWizard(TransactionCase):
         records_created_name_fr = records_created.with_context(lang="fr_FR").mapped(
             "name"
         )
-        nace_fr_names = list(map(lambda item: item.get("FR").get("value"), NACE_FR))
+        nace_fr_names = [item.get("FR").get("value") for item in NACE_FR]
         self.assertCountEqual(records_created_name_fr, nace_fr_names)
 
     @patch(MOCK_PATH, return_value=create_response(NACE_COMMON, NACE_EN, NACE_ES))

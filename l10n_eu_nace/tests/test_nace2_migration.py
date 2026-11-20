@@ -17,6 +17,8 @@ WIZARD_MODULE = "odoo.addons.l10n_eu_nace.wizard.res_partner_industry_eu_nace_wi
 
 
 class TestNace2Migration(BaseCommon):
+    _test_user_groups = ("base.group_system",)
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -48,6 +50,10 @@ class TestNace2Migration(BaseCommon):
             }
         )
         cls.dam = partner.create({"name": "Dam", "industry_id": cls.hydro.id})
+
+    def _search(self, domain):
+        # Each test runs as the test user, whose environment has no context
+        return self.industry.with_context(active_test=False).search(domain)
 
     def _get(self, code):
         return self.industry.browse(self.nace[code])
@@ -105,11 +111,11 @@ class TestNace2Migration(BaseCommon):
     def test_search_by_code(self):
         migrate_to_nace21(self.env)
         self.assertEqual(
-            self.industry.search([("nace_code_index", "ilike", " nace21:62.1 ")]),
+            self._search([("nace_code_index", "ilike", " nace21:62.1 ")]),
             self._get("62.1"),
         )
         self.assertEqual(
-            self.industry.search([("nace_code_index", "ilike", " nace2:62.01 ")]),
+            self._search([("nace_code_index", "ilike", " nace2:62.01 ")]),
             self.programming,
         )
 
@@ -126,11 +132,9 @@ class TestNace2Migration(BaseCommon):
 
     def test_rerun(self):
         migrate_to_nace21(self.env)
-        before = self.industry.search([]).read(["name", "active", "parent_id"])
+        before = self._search([]).read(["name", "active", "parent_id"])
         migrate_to_nace21(self.env)
-        self.assertEqual(
-            self.industry.search([]).read(["name", "active", "parent_id"]), before
-        )
+        self.assertEqual(self._search([]).read(["name", "active", "parent_id"]), before)
 
     def test_wizard_no_connection(self):
         wizard = self.env["res.partner.industry.eu.nace.wizard"].create({})

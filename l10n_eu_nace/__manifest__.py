@@ -6,15 +6,15 @@
 
 {
     "name": "European NACE partner categories",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "author": "Numérigraphe SARL, Sistheo, Moduon, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/community-data-files",
     "category": "Localization",
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "wizard/res_partner_industry_eu_nace_wizard_view.xml",
     ],
-    "maintainers": ["rafaelbn", "yajo", "edlopen"],
+    "maintainers": ["rafaelbn", "yajo", "EmilioPascual"],
     "depends": ["partner_industry_secondary"],
     "installable": True,
     "oca_data_manual": ["data/nace2.1.csv"],

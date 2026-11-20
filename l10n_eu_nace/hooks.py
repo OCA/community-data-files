@@ -2,7 +2,7 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 """Migration of NACE Rev. 2 industries to NACE Rev. 2.1, offline.
 
-It runs from the ``19.0.1.0.0`` migration script, and when installing the module
+It runs from the ``20.0.1.0.0`` migration script, and when installing the module
 for the NACE Rev. 2 sections that Odoo ships in ``base``.
 """
 
@@ -317,8 +317,8 @@ def migrate_industries(env, rows, correspondence, previous_codes, previous, new)
         if code not in current and row["nace2_code"] in old:
             candidates = old[row["nace2_code"]].sorted(lambda i: not i.active)
             reused[code] = candidates[:1]
-    replaced = industry_model.union(*old.values()) - industry_model.union(
-        *reused.values()
+    replaced = industry_model.union(old.values()) - industry_model.union(
+        reused.values()
     )
     # Archive the rest first, so their names don't clash with the new ones
     archived = replaced.filtered("active")
