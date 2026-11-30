@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2024-05-06 14:34+0000\n"
+"PO-Revision-Date: 2026-11-30 17:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: l10n_eu_nace
 #: model_terms:ir.ui.view,arch_db:l10n_eu_nace.partner_industry_nace_wizard_view_form
@@ -27,6 +27,8 @@ msgid ""
 "Code of the industry in each classification it belongs to, e.g. {\"nace2\": "
 "\"01.11\", \"nace21\": \"01.11\"}."
 msgstr ""
+"Codice del settore in ogni classificazione a cui appartiene, es. {\"nace2\": "
+"\"01.11\", \"nace21\": \"01.11\"}."
 
 #. module: l10n_eu_nace
 #. odoo-python
@@ -37,6 +39,10 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
+"Impossibile scaricare i dati NACE dal servizio UE. Non è stata apportata "
+"alcuna modifica; riprovare più tardi.\n"
+"\n"
+"%s"
 
 #. module: l10n_eu_nace
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry_eu_nace_wizard__create_uid
@@ -80,7 +86,7 @@ msgstr ""
 #. module: l10n_eu_nace
 #: model:ir.model,name:l10n_eu_nace.model_res_partner_industry
 msgid "Industry"
-msgstr ""
+msgstr "Settore"
 
 #. module: l10n_eu_nace
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry_eu_nace_wizard__write_uid
@@ -95,12 +101,12 @@ msgstr "Ultimo aggiornamento il"
 #. module: l10n_eu_nace
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry__nace_codes
 msgid "NACE Codes"
-msgstr ""
+msgstr "Codici NACE"
 
 #. module: l10n_eu_nace
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry__nace_code_index
 msgid "NACE Codes Index"
-msgstr ""
+msgstr "Indice codici NACE"
 
 #. module: l10n_eu_nace
 #: model:ir.model.fields,help:l10n_eu_nace.field_res_partner_industry__nace_code_index
@@ -108,6 +114,9 @@ msgid ""
 "NACE codes as searchable text, e.g. ' nace2:01.11 nace21:01.11 '. Search one "
 "code with [('nace_code_index', 'ilike', ' nace21:62.10 ')]."
 msgstr ""
+"Codici NACE come testo ricercabile, ad es. ' nace2:01.11 nace21:01.11 '. Per "
+"cercare un singolo codice, utilizzare [('nace_code_index', 'ilike', ' "
+"nace21:62.10 ')]."
 
 #. module: l10n_eu_nace
 #. odoo-python
