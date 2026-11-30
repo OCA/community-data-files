@@ -23,6 +23,23 @@ msgid "Cancel"
 msgstr "Prekliči"
 
 #. module: l10n_eu_nace
+#: model:ir.model.fields,help:l10n_eu_nace.field_res_partner_industry__nace_codes
+msgid ""
+"Code of the industry in each classification it belongs to, e.g. {\"nace2\": "
+"\"01.11\", \"nace21\": \"01.11\"}."
+msgstr ""
+
+#. module: l10n_eu_nace
+#. odoo-python
+#: code:addons/l10n_eu_nace/wizard/res_partner_industry_eu_nace_wizard.py:0
+msgid ""
+"Could not download the NACE data from the EU service. Nothing has been "
+"changed; please try again later.\n"
+"\n"
+"%s"
+msgstr ""
+
+#. module: l10n_eu_nace
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry_eu_nace_wizard__create_uid
 msgid "Created by"
 msgstr "Ustvaril"
@@ -53,13 +70,19 @@ msgstr "Uvoz panog po klasifikaciji NACE"
 #: model_terms:ir.ui.view,arch_db:l10n_eu_nace.partner_industry_nace_wizard_view_form
 msgid ""
 "Import NACE industries from ShowVoc API. This will\n"
-"                        create new industries or update existing ones with their\n"
+"                        create new industries or update existing ones with "
+"their\n"
 "                        translations for all active languages in the system."
 msgstr ""
 "Uvozi panoge NACE iz API-ja ShowVoc. S tem boš\n"
 "                        ustvaril nove panoge ali posodobil obstoječe z "
 "njihovimi\n"
 "                        prevodi za vse aktivne jezike v sistemu."
+
+#. module: l10n_eu_nace
+#: model:ir.model,name:l10n_eu_nace.model_res_partner_industry
+msgid "Industry"
+msgstr ""
 
 #. module: l10n_eu_nace
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry_eu_nace_wizard__write_uid
@@ -70,6 +93,23 @@ msgstr "Zadnji posodobil"
 #: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry_eu_nace_wizard__write_date
 msgid "Last Updated on"
 msgstr "Zadnjič posodobljeno"
+
+#. module: l10n_eu_nace
+#: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry__nace_codes
+msgid "NACE Codes"
+msgstr ""
+
+#. module: l10n_eu_nace
+#: model:ir.model.fields,field_description:l10n_eu_nace.field_res_partner_industry__nace_code_index
+msgid "NACE Codes Index"
+msgstr ""
+
+#. module: l10n_eu_nace
+#: model:ir.model.fields,help:l10n_eu_nace.field_res_partner_industry__nace_code_index
+msgid ""
+"NACE codes as searchable text, e.g. ' nace2:01.11 nace21:01.11 '. Search one "
+"code with [('nace_code_index', 'ilike', ' nace21:62.10 ')]."
+msgstr ""
 
 #. module: l10n_eu_nace
 #. odoo-python
