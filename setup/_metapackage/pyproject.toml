@@ -1,8 +1,9 @@
 [project]
 name = "odoo-addons-oca-community-data-files"
-version = "20.0.20261111.0"
+version = "20.0.20261204.0"
 dependencies = [
     "odoo-addon-base_bank_from_iban==20.0.*",
+    "odoo-addon-base_iso3166==20.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",
