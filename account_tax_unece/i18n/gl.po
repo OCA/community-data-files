@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-08-03 23:46+0000\n"
-"Last-Translator: Cándido Martínez <candido@supermercadoscooperativos.com>\n"
+"PO-Revision-Date: 2026-12-14 16:22+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: account_tax_unece
 #: model:ir.model,name:account_tax_unece.model_res_company
@@ -24,18 +24,22 @@ msgstr "Compañías"
 #. module: account_tax_unece
 #. odoo-python
 #: code:addons/account_tax_unece/models/account_tax.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "On sale VAT tax '%(tax)s' that has UNECE Category '%(unece_categ)s', you "
 "must set a VAT Exemption Reason Code."
 msgstr ""
+"No imposto de IVE de venda '%(tax)s' que ten a categoría UNECE '%"
+"(unece_categ)s', debe establecer un código de motivo de exención de IVE."
 
 #. module: account_tax_unece
 #. odoo-python
 #: code:addons/account_tax_unece/models/account_tax.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "On sale VAT tax '%s' you must set an UNECE Tax Category."
 msgstr ""
+"No imposto de IVE de venda '%s' debe establecer unha categoría de imposto "
+"UNECE."
 
 #. module: account_tax_unece
 #: model:ir.model.fields,help:account_tax_unece.field_account_tax__unece_categ_id
@@ -75,11 +79,13 @@ msgstr "Imposto"
 #. module: account_tax_unece
 #. odoo-python
 #: code:addons/account_tax_unece/models/account_tax.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Tax '%s' has UNECE Tax Category 'VAT' so its Tax Computation should be "
 "'Percentage'."
 msgstr ""
+"O imposto '%s' ten a categoría de imposto UNECE 'VAT', polo que o seu "
+"cálculo de imposto debería ser 'Porcentaxe'."
 
 #. module: account_tax_unece
 #: model:ir.model.fields.selection,name:account_tax_unece.selection__unece_code_list__type__tax_categ
