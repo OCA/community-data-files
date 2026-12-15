@@ -6,13 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields.selection,name:l10n_eu_product_adr_dangerous_goods.selection__product_product__label_first__12
@@ -23,8 +25,9 @@ msgstr ""
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__content_package
+#, fuzzy
 msgid "Content Packaging"
-msgstr ""
+msgstr "Contido da embalaxe"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_dangerous_uom__create_uid
@@ -33,8 +36,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__create_uid
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__create_uid
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_dangerous_uom__create_date
@@ -43,23 +47,27 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__create_date
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__create_date
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model_terms:ir.ui.view,arch_db:l10n_eu_product_adr_dangerous_goods.product_normal_form_view
+#, fuzzy
 msgid "Dangerous Packaging"
-msgstr ""
+msgstr "Envases perigosos"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_dangerous_uom
+#, fuzzy
 msgid "Dangerous UOM"
-msgstr ""
+msgstr "UM perigosa"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__dg_unit
+#, fuzzy
 msgid "Dg Unit"
-msgstr ""
+msgstr "Unidade Dg"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_dangerous_uom__display_name
@@ -68,28 +76,33 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__display_name
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__display_name
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__envir_hazardous
+#, fuzzy
 msgid "Environmentally hazardous"
-msgstr ""
+msgstr "Perigosos para o medio ambiente"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__flash_point
+#, fuzzy
 msgid "Flash point(°C)"
-msgstr ""
+msgstr "Punto de inflamación(°C)"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__h_no
+#, fuzzy
 msgid "H-No"
-msgstr ""
+msgstr "H-No"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__hazard_ind
+#, fuzzy
 msgid "Hazard identification"
-msgstr ""
+msgstr "Identificación de riscos"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields.selection,name:l10n_eu_product_adr_dangerous_goods.selection__product_product__packaging_group__2
@@ -103,33 +116,39 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__id
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__id
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields.selection,name:l10n_eu_product_adr_dangerous_goods.selection__product_product__packaging_group__3
+#, fuzzy
 msgid "II"
-msgstr ""
+msgstr "II"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields.selection,name:l10n_eu_product_adr_dangerous_goods.selection__product_product__packaging_group__4
+#, fuzzy
 msgid "III"
-msgstr ""
+msgstr "III"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__label_first
+#, fuzzy
 msgid "Label 1"
-msgstr ""
+msgstr "Etiqueta 1"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__label_second
+#, fuzzy
 msgid "Label 2"
-msgstr ""
+msgstr "Etiqueta 2"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__label_third
+#, fuzzy
 msgid "Label 3"
-msgstr ""
+msgstr "Etiqueta 3"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_dangerous_uom__write_uid
@@ -138,8 +157,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__write_uid
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__write_uid
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_dangerous_uom__write_date
@@ -148,14 +168,16 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__write_date
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__write_date
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_limited_amount
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__limited_amount_id
+#, fuzzy
 msgid "Limited Amount"
-msgstr ""
+msgstr "Importe limitado"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__nag
@@ -169,111 +191,133 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_class__name
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_storage_temp__name
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_wgk_class__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields.selection,name:l10n_eu_product_adr_dangerous_goods.selection__product_product__envir_hazardous__no
+#, fuzzy
 msgid "No"
-msgstr ""
+msgstr "Non"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_packaging_type
+#, fuzzy
 msgid "Packaging"
-msgstr ""
+msgstr "Embalaxe"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__packaging_group
+#, fuzzy
 msgid "Packaging Group"
-msgstr ""
+msgstr "Grupo de embalaxe"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__packaging_type_id
+#, fuzzy
 msgid "Packaging Type"
-msgstr ""
+msgstr "Tipo de embalaxe"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model_terms:ir.ui.view,arch_db:l10n_eu_product_adr_dangerous_goods.product_normal_form_view
+#, fuzzy
 msgid "Storage"
-msgstr ""
+msgstr "Almacenamento"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__storage_class_id
+#, fuzzy
 msgid "Storage Class"
-msgstr ""
+msgstr "Clase de almacenamento"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_storage_temp
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__storage_temp_id
+#, fuzzy
 msgid "Storage Temp"
-msgstr ""
+msgstr "Temperatura de almacenamento"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_storage_class
+#, fuzzy
 msgid "Storage class"
-msgstr ""
+msgstr "Clase de almacenamento"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__voc
+#, fuzzy
 msgid "VOC in%"
-msgstr ""
+msgstr "VOC en %"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__veva_code_empty
+#, fuzzy
 msgid "VeVA Code: Empty packaging"
-msgstr ""
+msgstr "Código VeVA: Envase baleiro"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__veva_code_full
+#, fuzzy
 msgid "VeVA Code: Full package"
-msgstr ""
+msgstr "Código VeVA: Paquete completo"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model,name:l10n_eu_product_adr_dangerous_goods.model_wgk_class
+#, fuzzy
 msgid "WGK class"
-msgstr ""
+msgstr "Clase WGK"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields,field_description:l10n_eu_product_adr_dangerous_goods.field_product_product__wgk_class_id
+#, fuzzy
 msgid "Wgk Class"
-msgstr ""
+msgstr "Clase WGK"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:ir.model.fields.selection,name:l10n_eu_product_adr_dangerous_goods.selection__product_product__envir_hazardous__yes
+#, fuzzy
 msgid "Yes"
-msgstr ""
+msgstr "Si"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:dangerous.uom,name:l10n_eu_product_adr_dangerous_goods.dangerous_uom_3
+#, fuzzy
 msgid "g (Gramm)"
-msgstr ""
+msgstr "g (gramo)"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:dangerous.uom,name:l10n_eu_product_adr_dangerous_goods.dangerous_uom_2
+#, fuzzy
 msgid "kg (Kilogramm)"
-msgstr ""
+msgstr "kg (quilogramo)"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:dangerous.uom,name:l10n_eu_product_adr_dangerous_goods.dangerous_uom_1
+#, fuzzy
 msgid "l (Liter)"
-msgstr ""
+msgstr "l (litro)"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:storage.temp,name:l10n_eu_product_adr_dangerous_goods.storage_temp_2
+#, fuzzy
 msgid "over 25°C"
-msgstr ""
+msgstr "máis de 25°C"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:storage.temp,name:l10n_eu_product_adr_dangerous_goods.storage_temp_1
+#, fuzzy
 msgid "to 25°C"
-msgstr ""
+msgstr "a 25°C"
 
 #. module: l10n_eu_product_adr_dangerous_goods
 #: model:storage.temp,name:l10n_eu_product_adr_dangerous_goods.storage_temp_3
+#, fuzzy
 msgid "to 30°C"
-msgstr ""
+msgstr "a 30°C"
