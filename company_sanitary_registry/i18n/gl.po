@@ -6,107 +6,126 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: company_sanitary_registry
 #: model_terms:ir.ui.view,arch_db:company_sanitary_registry.sanitary_registry_template
+#, fuzzy
 msgid "<span>CE</span>"
-msgstr ""
+msgstr "<span>CE</span>"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__category_id
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "Categoría"
 
 #. module: company_sanitary_registry
 #: model:ir.model,name:company_sanitary_registry.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__category_complete_name
+#, fuzzy
 msgid "Complete Name"
-msgstr ""
+msgstr "Nome completo"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__create_uid
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__create_date
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__display_name
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__id
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__write_uid
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__write_date
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_res_company__sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: company_sanitary_registry
 #: model:ir.actions.act_window,name:company_sanitary_registry.action_sanitary_registry
 #: model:ir.ui.menu,name:company_sanitary_registry.menu_action_sanitary_registry
+#, fuzzy
 msgid "Sanitary Registries"
-msgstr ""
+msgstr "Rexistros sanitarios"
 
 #. module: company_sanitary_registry
 #: model:ir.model,name:company_sanitary_registry.model_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_res_company__sanitary_registry_id
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__sanitary_registry_id
+#, fuzzy
 msgid "Sanitary Registry"
-msgstr ""
+msgstr "Rexistro sanitario"
 
 #. module: company_sanitary_registry
 #: model:ir.model,name:company_sanitary_registry.model_sanitary_registry_warehouse_category
+#, fuzzy
 msgid "Sanitary Registry Warehouse Category"
-msgstr ""
+msgstr "Rexistro sanitario por almacén e categoría"
 
 #. module: company_sanitary_registry
 #: model:ir.actions.act_window,name:company_sanitary_registry.sanitary_registry_warehouse_category_action
 #: model:ir.ui.menu,name:company_sanitary_registry.sanitary_registry_warehouse_category_menuitem
+#, fuzzy
 msgid "Sanitary Registry by Category and Warehouse"
-msgstr ""
+msgstr "Rexistro sanitario por categoría e almacén"
 
 #. module: company_sanitary_registry
 #. odoo-python
 #: code:addons/company_sanitary_registry/models/sanitary_registry.py:0
+#, fuzzy
 msgid "There are already sanitary registrations with values %s."
-msgstr ""
+msgstr "Xa existen rexistros sanitarios cos valores %s."
 
 #. module: company_sanitary_registry
 #: model:ir.model.fields,field_description:company_sanitary_registry.field_sanitary_registry_warehouse_category__warehouse_id
+#, fuzzy
 msgid "Warehouse"
-msgstr ""
+msgstr "Almacén"
