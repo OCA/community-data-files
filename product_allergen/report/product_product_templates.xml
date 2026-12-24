@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="product_allergens">
+        <t
+            t-if="label.get('allergens') and env['ir.config_parameter'].sudo().get_bool('product_allergen.show_allergens_on_product_labels')"
+        >
+            <div class="mb-2" style="text-align: center;">
+                <t t-foreach="label['allergens']" t-as="allergen">
+                    <img
+                        t-if="allergen.get('image')"
+                        t-att-src="allergen['image']"
+                        style="max-width: 24px; max-height: 24px; margin: 2px; display: inline-block;"
+                        t-att-title="allergen['name']"
+                        t-att-alt="allergen['name']"
+                    />
+                </t>
+            </div>
+        </t>
+    </template>
+
+    <template id="barcode_2x7_label" inherit_id="product.barcode_2x7_label">
+        <xpath
+            expr="//div[contains(@t-att-class, 'o_label_extra_content')]"
+            position="inside"
+        >
+            <t t-call="product_allergen.product_allergens" />
+        </xpath>
+    </template>
+
+    <template id="barcode_4x7_label" inherit_id="product.barcode_4x7_label">
+        <xpath expr="//div[hasclass('o_label_full')]" position="inside">
+            <t t-call="product_allergen.product_allergens" />
+        </xpath>
+    </template>
+
+    <template id="barcode_4x12_label" inherit_id="product.barcode_4x12_label">
+        <xpath expr="//div[hasclass('o_label_full')]" position="inside">
+            <t t-call="product_allergen.product_allergens" />
+        </xpath>
+    </template>
+
+    <template id="barcode_dymo_label" inherit_id="product.barcode_dymo_label">
+        <xpath expr="//div[hasclass('o_label_full')]" position="inside">
+            <t t-call="product_allergen.product_allergens" />
+        </xpath>
+    </template>
+</odoo>

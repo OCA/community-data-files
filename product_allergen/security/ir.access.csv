@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_allergen_allergen_user,access_allergen_allergen_user,allergen.allergen,base.group_user,r,
+access_allergen_allergen_system,access_allergen_allergen_system,allergen.allergen,base.group_system,crud,
