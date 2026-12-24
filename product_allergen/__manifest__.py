@@ -4,14 +4,14 @@
 {
     "name": "Product Allergen",
     "summary": "Add allergen information to products",
-    "version": "18.0.1.0.0",
+    "version": "20.0.1.0.0",
     "author": "Tecnativa, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/community-data-files",
     "license": "AGPL-3",
     "category": "Product",
     "depends": ["product"],
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "data/allergen_data.xml",
         "views/allergen_allergen_views.xml",
         "views/product_views.xml",
